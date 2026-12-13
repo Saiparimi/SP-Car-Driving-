@@ -1,0 +1,6 @@
+{
+  "name": "Bharat Drive",
+  "description": "Open-world 3D Indian car driving simulator with 14 sculpted Indian cars, unique per-car 3D dashboards, zero-lag cockpit view, illuminated night cities, live AI traffic, and GPS navigation.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

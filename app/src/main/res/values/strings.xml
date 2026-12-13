@@ -1,0 +1,25 @@
+<resources>
+    <string name="app_name">Bharat Drive</string>
+    <string name="showroom_subtitle">INDIAN OPEN-WORLD 3D DRIVING SIMULATOR</string>
+    <string name="action_drive_now">DRIVE NOW</string>
+    <string name="action_lobby">Showroom</string>
+    <string name="action_gps">GPS Map</string>
+    <string name="action_camera">Camera</string>
+    <string name="action_lights">Lights</string>
+    <string name="action_horn">Horn</string>
+    <string name="action_menu">Controls</string>
+    <string name="action_reset_car">Reset to Road</string>
+    <string name="gps_title">BHARAT GPS NAVIGATION</string>
+    <string name="gps_set_route">Set GPS Route</string>
+    <string name="gps_fast_travel">Fast Travel</string>
+    <string name="gps_clear_route">Clear Route</string>
+    <string name="cd_gps_arrow">Open GPS Navigation Map</string>
+    <string name="cd_camera_switch">Switch Camera View</string>
+    <string name="cd_headlights">Toggle Headlights</string>
+    <string name="cd_horn">Honk Horn</string>
+    <string name="cd_menu">Open Quick Menu</string>
+    <string name="cd_steer_left">Steer Left</string>
+    <string name="cd_steer_right">Steer Right</string>
+    <string name="cd_brake">Brake and Reverse</string>
+    <string name="cd_accelerate">Accelerate</string>
+</resources>
